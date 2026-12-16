@@ -2355,4 +2355,162 @@ form { padding: 24px; }
     margin-top: 4px;
 }
 
+/* ===== FINALSAY PROJECT SECTION ===== */
+.section-subtitle {
+    margin-top: 4px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+}
+
+.finalsay-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.finalsay-card .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.finalsay-card-wide {
+    grid-column: 1 / -1;
+}
+
+.finalsay-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--bg-tertiary);
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.finalsay-badge.azure {
+    background: rgba(59, 130, 246, 0.12);
+    color: #3b82f6;
+    border-color: rgba(59, 130, 246, 0.25);
+}
+
+.finalsay-badge.github {
+    background: rgba(139, 92, 246, 0.12);
+    color: #8b5cf6;
+    border-color: rgba(139, 92, 246, 0.25);
+}
+
+.finalsay-badge.container {
+    background: rgba(16, 185, 129, 0.12);
+    color: #10b981;
+    border-color: rgba(16, 185, 129, 0.25);
+}
+
+.finalsay-badge.local {
+    background: rgba(245, 158, 11, 0.12);
+    color: #f59e0b;
+    border-color: rgba(245, 158, 11, 0.25);
+}
+
+.finalsay-link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.finalsay-link-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 10px;
+}
+
+.finalsay-link-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: var(--transition);
+}
+
+.finalsay-link-item:hover {
+    border-color: var(--primary);
+    background: color-mix(in srgb, var(--primary) 6%, var(--bg-secondary));
+    transform: translateY(-1px);
+}
+
+.finalsay-link-item i {
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.finalsay-link-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.finalsay-link-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.finalsay-link-url {
+    font-size: 0.84rem;
+    color: var(--primary);
+    word-break: break-all;
+}
+
+.finalsay-paths {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.finalsay-path-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.finalsay-path-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.finalsay-path-code {
+    font-size: 0.8rem;
+    color: var(--text-primary);
+    word-break: break-all;
+}
+
+@media (max-width: 900px) {
+    .finalsay-grid {
+        grid-template-columns: 1fr;
+    }
+    .finalsay-path-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
 

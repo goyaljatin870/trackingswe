@@ -313,6 +313,175 @@
                     <p class="empty-state"><i class="fas fa-file-alt"></i>No reports uploaded yet</p>
                 </div>
             </section>
+
+            <!-- ===== FinalSay Project Section ===== -->
+            <section class="content-section" id="section-finalsay">
+                <div class="section-header">
+                    <div>
+                        <h2>FinalSay Project</h2>
+                        <p class="section-subtitle">Live deployments, API health endpoints, and local workspace paths for <code>FinalSay-prototype-main</code></p>
+                    </div>
+                    <div class="header-actions">
+                        <a href="https://lemon-grass-09a9c0e00.4.azurestaticapps.net" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fas fa-external-link-alt"></i> Open Live App
+                        </a>
+                    </div>
+                </div>
+
+                <div class="finalsay-grid">
+                    <!-- Primary Azure Frontend -->
+                    <div class="card finalsay-card">
+                        <div class="card-header">
+                            <h3><i class="fas fa-cloud"></i> Primary Azure Frontend</h3>
+                            <span class="finalsay-badge azure">Azure Static Web Apps</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="finalsay-link-list">
+                                <a class="finalsay-link-item" href="https://lemon-grass-09a9c0e00.4.azurestaticapps.net" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">App</span>
+                                        <span class="finalsay-link-url">https://lemon-grass-09a9c0e00.4.azurestaticapps.net</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="https://lemon-grass-09a9c0e00.4.azurestaticapps.net/login" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Login</span>
+                                        <span class="finalsay-link-url">https://lemon-grass-09a9c0e00.4.azurestaticapps.net/login</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Secondary Frontend Mirror -->
+                    <div class="card finalsay-card">
+                        <div class="card-header">
+                            <h3><i class="fab fa-github"></i> Secondary Frontend Mirror</h3>
+                            <span class="finalsay-badge github">GitHub Pages</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="finalsay-link-list">
+                                <a class="finalsay-link-item" href="https://goyaljatin870.github.io/FinalSay-prototypes/" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">App Mirror</span>
+                                        <span class="finalsay-link-url">https://goyaljatin870.github.io/FinalSay-prototypes/</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Azure Backend -->
+                    <div class="card finalsay-card finalsay-card-wide">
+                        <div class="card-header">
+                            <h3><i class="fas fa-server"></i> Azure Backend</h3>
+                            <span class="finalsay-badge container">Container Apps — finalsay-backend (finalsay-rg)</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="finalsay-link-list finalsay-link-grid">
+                                <a class="finalsay-link-item" href="https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Base URL</span>
+                                        <span class="finalsay-link-url">https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/api" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">API Base</span>
+                                        <span class="finalsay-link-url">.../api</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/api/health" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Liveness</span>
+                                        <span class="finalsay-link-url">.../api/health</span>
+                                    </div>
+                                    <i class="fas fa-heartbeat"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/api/health/ready" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">DB Readiness</span>
+                                        <span class="finalsay-link-url">.../api/health/ready</span>
+                                    </div>
+                                    <i class="fas fa-database"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/api/health/ml" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">ML Status</span>
+                                        <span class="finalsay-link-url">.../api/health/ml</span>
+                                    </div>
+                                    <i class="fas fa-brain"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="https://finalsay-backend.nicewave-0409bde1.australiaeast.azurecontainerapps.io/api/health/details" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Detailed Status</span>
+                                        <span class="finalsay-link-url">.../api/health/details</span>
+                                    </div>
+                                    <i class="fas fa-info-circle"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Local Development & Project Root -->
+                    <div class="card finalsay-card finalsay-card-wide">
+                        <div class="card-header">
+                            <h3><i class="fas fa-laptop-code"></i> Local Dev URLs &amp; Project Root</h3>
+                            <span class="finalsay-badge local">FinalSay-prototype-main</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="finalsay-link-list finalsay-link-grid">
+                                <a class="finalsay-link-item" href="http://127.0.0.1:5173" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Local Frontend</span>
+                                        <span class="finalsay-link-url">http://127.0.0.1:5173</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="http://127.0.0.1:8000" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Local Backend API</span>
+                                        <span class="finalsay-link-url">http://127.0.0.1:8000</span>
+                                    </div>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a class="finalsay-link-item" href="http://127.0.0.1:8000/api/health/ready" target="_blank" rel="noopener noreferrer">
+                                    <div class="finalsay-link-info">
+                                        <span class="finalsay-link-label">Local Health Ready</span>
+                                        <span class="finalsay-link-url">http://127.0.0.1:8000/api/health/ready</span>
+                                    </div>
+                                    <i class="fas fa-heartbeat"></i>
+                                </a>
+                            </div>
+                            <div class="finalsay-paths">
+                                <div class="finalsay-path-row">
+                                    <div class="finalsay-path-meta">
+                                        <span class="finalsay-link-label">Backend Directory</span>
+                                        <code class="finalsay-path-code">C:\Users\goyal\Downloads\FinalSay-prototype-main 3\FinalSay-prototype-main 3\FinalSay-prototype-main\backend</code>
+                                    </div>
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="copyFinalSayText('C:\\Users\\goyal\\Downloads\\FinalSay-prototype-main 3\\FinalSay-prototype-main 3\\FinalSay-prototype-main\\backend', 'Backend path')">
+                                        <i class="fas fa-copy"></i> Copy
+                                    </button>
+                                </div>
+                                <div class="finalsay-path-row">
+                                    <div class="finalsay-path-meta">
+                                        <span class="finalsay-link-label">Frontend Directory</span>
+                                        <code class="finalsay-path-code">C:\Users\goyal\Downloads\FinalSay-prototype-main 3\FinalSay-prototype-main 3\FinalSay-prototype-main\apps\web</code>
+                                    </div>
+                                    <button type="button" class="btn btn-secondary btn-sm" onclick="copyFinalSayText('C:\\Users\\goyal\\Downloads\\FinalSay-prototype-main 3\\FinalSay-prototype-main 3\\FinalSay-prototype-main\\apps\\web', 'Frontend path')">
+                                        <i class="fas fa-copy"></i> Copy
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
         </main>
     </div>
 

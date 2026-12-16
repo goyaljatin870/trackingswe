@@ -627,6 +627,7 @@ function buildNavigation() {
         { id: 'weekly', icon: 'fa-calendar-week', label: 'Weekly View' },
         { id: 'presentations', icon: 'fa-file-powerpoint', label: 'Presentations' },
         { id: 'reports', icon: 'fa-file-alt', label: 'Reports' },
+        { id: 'finalsay', icon: 'fa-shield-alt', label: 'FinalSay' },
     ];
 
     nav.innerHTML = items.map((item, i) =>
@@ -1396,6 +1397,22 @@ function showToast(message, type = 'success') {
         toast.style.transition = '0.3s ease';
         setTimeout(() => toast.remove(), 300);
     }, 2500);
+}
+
+function copyFinalSayText(text, label = 'Text') {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+            .then(() => showToast(`${label} copied!`, 'success'))
+            .catch(() => showToast('Unable to copy to clipboard', 'error'));
+    } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        showToast(`${label} copied!`, 'success');
+    }
 }
 
 // ===== FILE MANAGEMENT (Presentations & Reports) =====
